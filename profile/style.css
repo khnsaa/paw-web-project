@@ -1,0 +1,230 @@
+:root {
+  --bg-cream: #f4f7fb;
+  --white: #ffffff;
+  --pastel-blue: #cfe0f5;
+  --mid-blue: #6e94c4;
+  --navy: #1e2d4a;
+  --row-alt: #eaf1fa;
+  --border: 2px solid var(--navy);
+  --shadow: 4px 4px 0px var(--navy);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-cream);
+  background-image: radial-gradient(var(--pastel-blue) 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+  color: var(--navy);
+  font-family: 'Space Mono', monospace;
+  line-height: 1.6;
+  padding: 24px 16px;
+}
+
+header,
+nav,
+main,
+footer {
+  max-width: 960px;
+  margin: 0 auto 20px auto;
+}
+
+/* Header */
+header {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 28px 20px;
+  text-align: center;
+  position: relative;
+}
+
+header::before {
+  content: "✿ PROFIL MAHASISWA INFORMATIKA • EST. 2026 ✿";
+  display: inline-block;
+  background: var(--pastel-blue);
+  border: var(--border);
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+header h1 {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(1rem, 2.5vw, 1.45rem);
+  line-height: 1.5;
+  color: var(--navy);
+}
+
+/* Navigasi */
+nav {
+  background: var(--pastel-blue);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 12px 16px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--navy);
+  background: var(--white);
+  border: var(--border);
+  padding: 7px 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+nav a:hover {
+  background: var(--navy);
+  color: var(--white);
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0px var(--mid-blue);
+}
+
+/* Main Sections (Retro Window Style) */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+section {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 0 22px 22px 22px;
+  overflow-x: auto;
+}
+
+section h2 {
+  background: var(--pastel-blue);
+  border-bottom: var(--border);
+  margin: 0 -22px 20px -22px;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+section h2::before {
+  content: "▪ ";
+}
+
+/* Bagian Profil */
+#profil {
+  display: flow-root;
+}
+
+.profile-img {
+  float: left;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: var(--border);
+  box-shadow: 4px 4px 0px var(--mid-blue);
+  margin: 0 22px 16px 0;
+  background: var(--bg-cream);
+}
+
+#profil p {
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+}
+
+#profil h3 {
+  clear: both;
+  font-size: 0.95rem;
+  background: var(--bg-cream);
+  border: var(--border);
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 8px 0 12px 0;
+}
+
+#profil ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+#profil ul li {
+  background: var(--bg-cream);
+  border: var(--border);
+  padding: 10px 14px;
+  font-size: 0.88rem;
+}
+
+/* Tabel Mata Kuliah */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  min-width: 720px;
+}
+
+th,
+td {
+  border: 1.5px solid var(--navy);
+  padding: 9px 10px;
+  text-align: left;
+}
+
+thead th {
+  background: var(--pastel-blue);
+  font-weight: 700;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--row-alt);
+}
+
+tbody tr:hover {
+  background: #dce9f9;
+}
+
+tfoot td {
+  background: var(--pastel-blue);
+  font-weight: 700;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 14px;
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Responsif Mobile */
+@media (max-width: 600px) {
+  .profile-img {
+    float: none;
+    display: block;
+    margin: 0 auto 16px auto;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+}
