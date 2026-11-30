@@ -1,8 +1,146 @@
-<section class="projects-nav">
-  <h2>Daftar Tugas PAW</h2>
-  <div class="nav-links">
-    <a href="../dasboard-tugas-kuliah_6/dist/index.html" class="pixel-btn">Dashboard Tugas Kuliah</a>
-    <a href="../pencatat-keuangan-mahasiswa_7/dist/index.html" class="pixel-btn">Pencatat Keuangan</a>
-    <a href="../direktori-kafe_8/dist/index.html" class="pixel-btn">Direktori Kafe</a>
-  </div>
-</section>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PIXELTASK — Profil Developer Alya Khansa D (1247050105)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..700,0..1,-50..200"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            error: '#ba1a1a',
+            'surface-ivory': '#FAF9F5',
+            'on-secondary-fixed': '#001d32',
+            secondary: '#316289',
+            'on-primary-fixed-variant': '#324769',
+            surface: '#fbf9f3',
+            'mist-blue': '#D9E6F2',
+            outline: '#74777f',
+            'surface-tint': '#4a5f82',
+            'on-background': '#1b1c18',
+            tertiary: '#132b4c',
+            'secondary-fixed': '#cde5ff',
+            'surface-pure': '#FFFFFF',
+            'primary-fixed-dim': '#b1c7ef',
+            'surface-container-highest': '#e4e2dd',
+            'tertiary-fixed': '#d6e3ff',
+            'quest-amber': '#D97706',
+            'surface-container': '#f0eee8',
+            'primary-fixed': '#d5e3ff',
+            primary: '#132b4b',
+            'on-surface-variant': '#44474e',
+            'surface-container-high': '#eae8e2',
+            background: '#fbf9f3',
+            'quest-sage': '#2E6F40',
+            'secondary-container': '#a2d1fd',
+            'tertiary-container': '#2b4164',
+            'on-secondary': '#ffffff',
+            'on-primary': '#ffffff',
+            'primary-container': '#2b4162',
+            'quest-sage-bg': '#DCFCE7',
+            'on-surface': '#1b1c18',
+            'quest-amber-bg': '#FEF3C7',
+            'outline-variant': '#c4c6cf',
+          },
+          borderRadius: {
+            DEFAULT: '0.125rem',
+            lg: '0.25rem',
+            xl: '0.5rem',
+            full: '0.75rem',
+          },
+          spacing: {
+            'space-xs': '0.25rem',
+            'space-sm': '0.5rem',
+            'space-md': '1rem',
+            'space-lg': '1.5rem',
+            'space-xl': '2.5rem',
+          },
+          fontFamily: {
+            'headline-lg': ['Space Mono', 'monospace'],
+            'headline-md': ['Space Mono', 'monospace'],
+            'headline-sm': ['Space Mono', 'monospace'],
+            'headline-xl': ['Space Mono', 'monospace'],
+            'label-lg': ['Space Mono', 'monospace'],
+            'label-md': ['Space Mono', 'monospace'],
+            'label-sm': ['Space Mono', 'monospace'],
+            'body-lg': ['Manrope', 'sans-serif'],
+            'body-md': ['Manrope', 'sans-serif'],
+            'body-sm': ['Manrope', 'sans-serif'],
+          },
+          fontSize: {
+            'headline-xl': ['32px', { lineHeight: '40px', letterSpacing: '0.02em', fontWeight: '700' }],
+            'headline-lg': ['22px', { lineHeight: '30px', letterSpacing: '0.01em', fontWeight: '700' }],
+            'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0.01em', fontWeight: '700' }],
+            'headline-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.02em', fontWeight: '700' }],
+            'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.06em', fontWeight: '700' }],
+            'label-md': ['11px', { lineHeight: '16px', letterSpacing: '0.05em', fontWeight: '700' }],
+            'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '700' }],
+            'body-lg': ['16px', { lineHeight: '26px', fontWeight: '500' }],
+            'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @layer base {
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        scroll-behavior: smooth;
+      }
+      body {
+        overscroll-behavior: none;
+        background-image: radial-gradient(#d9e6f2 1.25px, transparent 1.25px);
+        background-size: 20px 20px;
+      }
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+    @keyframes marquee {
+      0% {
+        transform: translateX(0%);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marquee 28s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+  <!-- TOP FIXED HEADER -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-mist-blue border-b-2 border-primary-container shadow-[0_4px_0px_#132b4b]">
+    <div class="h-20 w-full px-4 sm:px-space-lg flex items-center justify-between">
+      <div class="flex items-center gap-space-md">
+        <!-- Pixel Logo Badge -->
+        <a href="#profil-mahasiswa" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 bg-primary text-on-primary border-2 border-primary flex items-center justify-center shadow-[2px_2px_0px_#316289] group-hover:-translate-y-0.5 transition-transform">
+            <span class="material-symbols-outlined text-[20px]">terminal</span>
+          </div>
+          <div class="flex items-center gap-space-xs">
+            <span class="font-headline-md text-headline-md tracking-wider text-primary">PIXELTASK</span>
+            <span class
